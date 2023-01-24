@@ -1,0 +1,14 @@
+Welcome to the 4P02_Winter_2023_MAPS wiki!
+
+
+== Research ==
+=== Accessibility ===
+https://www.w3.org/WAI/fundamentals/accessibility-principles/
+
+
+User stories for web access: https://www.w3.org/WAI/people-use-web/
+
+
+Preliminary tests for site accessibility: https://www.w3.org/WAI/test-evaluate/preliminary/
+
+== Style Guide ==
