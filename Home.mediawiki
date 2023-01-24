@@ -12,3 +12,6 @@ User stories for web access: https://www.w3.org/WAI/people-use-web/
 Preliminary tests for site accessibility: https://www.w3.org/WAI/test-evaluate/preliminary/
 
 == Style Guide ==
+
+== Jira ==
+User stories / issues: https://www.atlassian.com/agile/tutorials/issues
