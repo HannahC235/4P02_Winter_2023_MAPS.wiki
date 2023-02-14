@@ -14,6 +14,8 @@ Preliminary tests for site accessibility: https://www.w3.org/WAI/test-evaluate/p
 
 Colour Blindness: https://webaim.org/resources/contrastchecker/
 
+Predictive Text: For the most part the users device should take care of this issue. The only time a user would potentially need this is when they are using a search so a google custom search bar can have autocomplete implemented if needed. https://developers.google.com/custom-search/docs/overview
+
 === Tech Stack ===
 
 == Style Guide ==
