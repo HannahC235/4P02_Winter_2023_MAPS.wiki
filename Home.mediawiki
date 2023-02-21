@@ -2,6 +2,8 @@ Welcome to the 4P02_Winter_2023_MAPS wiki!
 
 
 == Research ==
+https://www.notlmuseum.ca/shared/media/editor/file/2021%20french%20guide.pdf
+
 === Accessibility ===
 https://www.w3.org/WAI/fundamentals/accessibility-principles/
 
