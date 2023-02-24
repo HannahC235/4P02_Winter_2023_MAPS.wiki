@@ -23,5 +23,7 @@ Predictive Text: For the most part the users device should take care of this iss
 == Style Guide ==
 https://www.figma.com/file/oxYQWpeQE7x23EdouH5hzH/Museum-Map?node-id=0%3A1&t=rZAO9v1bmmV4bp83-0
 
+https://www.figma.com/file/agPjwBJTyJqLLM20se3Mzy/NOTL-Museum?node-id=4%3A30
+
 == Jira ==
 User stories / issues: https://www.atlassian.com/agile/tutorials/issues
