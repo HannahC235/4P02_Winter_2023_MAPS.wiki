@@ -30,4 +30,5 @@ User stories / issues: https://www.atlassian.com/agile/tutorials/issues
 
 == Database Design ==
 [ERDiagramMuseum.pdf](https://github.com/HannahC235/4P02_Winter_2023_MAPS/files/10852772/ERDiagramMuseum.pdf)
-[DatabaseSQL - WIP.docx](https://github.com/HannahC235/4P02_Winter_2023_MAPS/files/10853168/Database.SQL.-.WIP.docx)
+[DatabaseSQL - WIP.docx](https://github.com/HannahC235/4P02_Winter_2023_MAPS/files/10853517/Database.SQL.-.WIP.docx)
+
