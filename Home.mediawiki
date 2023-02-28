@@ -27,3 +27,6 @@ https://www.figma.com/file/agPjwBJTyJqLLM20se3Mzy/NOTL-Museum?node-id=4%3A30
 
 == Jira ==
 User stories / issues: https://www.atlassian.com/agile/tutorials/issues
+
+== Database Design ==
+[ERDiagramMuseum.pdf](https://github.com/HannahC235/4P02_Winter_2023_MAPS/files/10852772/ERDiagramMuseum.pdf)
