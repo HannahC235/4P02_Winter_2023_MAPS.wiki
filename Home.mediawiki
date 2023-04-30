@@ -20,6 +20,20 @@ Predictive Text: For the most part the users device should take care of this iss
 
 === Tech Stack ===
 
+This section outlines which technology resources were used in creating the interactive map, which will help when modifications are required in the future. All of the code can be found in the public page on GitHub for our team.
+
+The front-end display of the interactive map was created using html and css.
+ 
+The html code can be found in project/index.html and the css can be found in project/shared/skins/default. 
+
+The back-end pages responsible for user authentication and updating exhibit and artifact information were creating using React apps and Nodejs. The code can be located in project/backEnd/. 
+ 
+The pages can be found in the src folder. Once the code is downloaded, navigate to the project directory using the terminal and run “npm install”. After the dependencies have been installed, run “npm start” in order to view in a browser. 
+
+The database used to store artifact and exhibit information is Supabase, which is open-source. The details for the database is: https://lrmeyctmnvxcquqwhbkd.supabase.co
+
+Further information on the technology and database design/sql can be found project/notlmuseum.sql and in the Database Design below. 
+
 == Style Guide ==
 
 https://www.figma.com/file/AMLt6YNkJHMNr3tTi9HXi2/Style-Guide?node-id=0-1&t=efL6vUMe2kNQ4pUv-0
